@@ -1,6 +1,6 @@
 {
   "name": "GIST 604B - Copilot Test Environment",
-  "image": "aaryno/devcontainer-base-python:fall-2025",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -24,6 +24,6 @@
     }
   },
   "forwardPorts": [8888],
-  "postCreateCommand": "pip install pandas geopandas && echo '🤖 Copilot Test Environment Ready! Try typing Python code to see AI suggestions.'",
+  "postCreateCommand": "pip install pandas geopandas numpy matplotlib jupyter && echo '🤖 Copilot Test Environment Ready! Try typing Python code to see AI suggestions.'",
   "remoteUser": "vscode"
 }
