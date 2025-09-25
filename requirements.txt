@@ -1,0 +1,10 @@
+# Python dependencies for GIST 604B Copilot testing
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
+
+# Optional GIS libraries for advanced testing
+geopandas>=0.13.0
+rasterio>=1.3.0
+shapely>=2.0.0

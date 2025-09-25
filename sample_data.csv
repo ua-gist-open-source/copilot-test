@@ -1,0 +1,7 @@
+station_id,station_name,latitude,longitude,elevation,temperature
+A001,Downtown Tucson,32.2319,-110.9501,760,28.5
+A002,University of Arizona,32.2297,-110.9507,750,27.8
+A003,Tucson Mountains,32.2108,-110.9889,920,25.2
+A004,Catalina Foothills,32.3176,-110.9037,850,26.1
+A005,Davis-Monthan AFB,32.1665,-110.8828,790,29.3
+A006,Saguaro National Park,32.2967,-110.7397,980,24.8

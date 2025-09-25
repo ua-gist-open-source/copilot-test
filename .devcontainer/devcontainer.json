@@ -1,0 +1,29 @@
+{
+  "name": "GIST 604B - Copilot Test Environment",
+  "image": "aaryno/devcontainer-base-python:fall-2025",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.pylance",
+        "ms-toolsai.jupyter",
+        "github.copilot",
+        "github.copilot-chat",
+        "ms-python.black-formatter",
+        "charliermarsh.ruff"
+      ],
+      "settings": {
+        "github.copilot.enable": {
+          "*": true,
+          "python": true,
+          "jupyter": true
+        },
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.linting.enabled": true
+      }
+    }
+  },
+  "forwardPorts": [8888],
+  "postCreateCommand": "pip install pandas geopandas && echo '🤖 Copilot Test Environment Ready! Try typing Python code to see AI suggestions.'",
+  "remoteUser": "vscode"
+}
